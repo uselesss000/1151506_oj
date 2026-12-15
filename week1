@@ -27,10 +27,3 @@ int main() {
     return 0;
 }
 
-2.
-int main() {
-	int a,b;
-  	std::cin>>a,b;
-  	std::cout<<a*b*2<<endl;
-	return 0;
-}
