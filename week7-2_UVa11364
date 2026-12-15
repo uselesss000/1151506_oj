@@ -1,0 +1,15 @@
+#include <iostream>
+
+using namespace std;
+
+
+int main() {
+	int i,e,f,s;
+	cin>>f;
+	for (i = 0; i <= f; i++) {
+		cin>> s;
+		for (e = 0; e<=s; e++) {
+			
+		}
+	}
+}
