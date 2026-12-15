@@ -1,0 +1,33 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+	int c, b, a, number;
+    int fnumber, bnumber, cnumber;
+	string ans;
+	while (cin>>c>>b && c != 0)
+ 	{
+ 		while (c/10 != 0) {
+ 			number = (c%10);
+ 			fnumber = (b%10);
+ 			if (number + fnumber >= 10) {
+ 				a += 1;
+			}
+ 			c /= 10;
+ 			b /= 10;
+ 			bnumber = b;
+ 			cnumber = c;
+		}
+		if (bnumber +cnumber >= 10) {
+			a += 1;
+		}
+		if (a == 0) {
+			ans += "No carry operation.\n";
+		} else {
+			ans += to_string(a) + " carry operation.\n";
+		}
+		a=0;
+	}
+	cout <<ans;
+ }
