@@ -1,0 +1,18 @@
+#include <cmath>
+#include <iostream>
+#include <string>
+#include <stdio.h>
+using namespace std;
+
+int main() {
+	int a, b, i, max;
+	string ans;
+	while (cin>>a>>b && a != 0 && b != 0 && 0<a && a<=b && b<=100000) {
+		for (i=a; i<=b; i++) {
+			if (sqrt(i)) {
+				max = sqrt(i);
+			}
+		}
+		ans += to_string(max) + "\n";
+	}
+	cout<<an
