@@ -1,0 +1,50 @@
+#include <iostream>
+#include <cmath>
+#include <string>
+using namespace std;
+
+int main() {
+	int i;
+	string ans;
+	while (cin>>i and i != 0) {
+		string number;
+		int max = 2;
+		int count = 0;
+		int m = 0;
+		if (i == 1) {
+			ans += "The parity of 1 is 1\n";	
+		} else if (i == 2) {
+			ans += "The parity of 10 is 2\n";
+		} else {
+			while (max<i) {
+				max = max*2;
+				count++;
+			}
+			if (max>i) {
+				max = max/2;
+				count--;
+			}
+			while (count != 0) {	
+				if (max <= i) {
+					number = number + to_string(i/max);
+					m++;
+				} else {
+					number += "0";
+				}
+				i = i - (max * (i/max));
+				max = max/2;
+				count--;
+			}
+			number += to_string(i/2);
+			number += to_string(i%2);
+			if (i/2 == 1) {
+				m++;
+			}
+			if (i%2 == 1) {
+				m++;
+			}
+			ans += "The parity of " + number + " is " + to_string(m) + "\n";
+		}
+	}
+	cout <<ans;
+}
