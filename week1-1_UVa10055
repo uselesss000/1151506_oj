@@ -1,0 +1,27 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    // Q1: What type should be used for very large integers?
+    // Q2: What are the two values to read each time?
+    int i;
+    i=0;
+
+
+    // Q3: How do we continue reading until the input ends?
+    while (i<3) {
+        // Q4: Which value is larger?
+        int a, b;
+        cin>>a,b;
+        if (a > b) {
+            cout << a-b << endl;
+            i += 1;
+        } else {
+            cout << b-a << endl;
+            i += 1;
+        }
+    }
+
+    // Q5: What value should the program return on success?
+    return 0;
+}
