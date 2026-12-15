@@ -1,0 +1,35 @@
+#include <iostream>
+#include <cmath>
+#include <string>
+using namespace std;
+
+int main() {
+	int i;
+	string ans;
+	while (cin>>i and i != -1) {
+		int max = 3;
+		int count = 0;
+		while (max < i) {
+			max *= 3;
+			count++;
+		}
+		if (max > i) {
+			count--;
+			max /= 3;
+		}
+		while (count != 0) {
+			if (max<i) {
+				ans += to_string(i/max);
+			} else {
+				ans += "0";
+			}
+			i -= max * (i/max);
+			max /= 3;
+			count--;
+		}
+		ans += to_string(i/3);
+		ans += to_string(i%3);
+		ans += "\n";
+	}
+	cout<<ans;
+}
