@@ -1,0 +1,18 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	string word, dic, ans, final;
+	map<string, string>dict;
+	while (cin>>word>>dic && word != "") {
+		dict[dic] = word;
+	}
+	while (cin>>ans) {
+		if (dict.count(ans) > 0) {
+			final += dict[ans] + "\n";
+		} else {
+			final += "eh\n";
+		}
+	}
+	cout <<final;
+}
