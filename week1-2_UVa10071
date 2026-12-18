@@ -1,7 +1,28 @@
-2.
+#include <iostream>
+#include <string>
+using namespace std;
+
 int main() {
-	int a,b;
-  	std::cin>>a,b;
-  	std::cout<<a*b*2<<endl;
-	return 0;
+	string word, ans;
+	int cases;
+	cases=0;
+	while (cin>>word && word != "#") {
+		cases+=1;
+		if (word == "HELLO") {
+			ans += "Case " + to_string(cases) + ": " + "ENGLISH\n";
+		} else if (word == "BONJOUR") {
+			ans += "Case " + to_string(cases) + ": " + "FRENCH\n";
+		} else if (word == "HOLA") {
+			ans += "Case " + to_string(cases) + ": " + "SPANISH\n";
+		} else if (word == "HALLO") {
+			ans += "Case " + to_string(cases) + ": " + "GERMAN\n";
+		} else if (word == "CIAO") {
+			ans += "Case " + to_string(cases) + ": " + "ITALIAN\n";
+		} else if (word == "ZDRAVSTVUJTE") {
+			ans += "Case " + to_string(cases) + ": " + "RUSSIAN\n";
+		} else {
+			ans += "Case " + to_string(cases) + ": " + "UNKNOWN\n";
+		}
+	}
+	cout <<ans;
 }
