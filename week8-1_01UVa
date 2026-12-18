@@ -1,16 +1,24 @@
-#include <cmath>
 #include <iostream>
 #include <string>
 using namespace std;
 
 int main() {
-	int n, i, x, numb;
-	string ans;
-	cin>>n;
-	for (i = 0; i < n; i++) {
-		cin>>x;
-		numb = (((x*567/9 + 7492)*235/47-498)/10)%10;
-		ans += to_string(abs(numb)) + "\n";
+	int x=0;
+	int money =0;
+	cin >>x;
+	if (!(1<=x<=100)) {
+		return 0;
+	}
+	string a,ans;
+	int b=0;
+	for (int i=0; i<x; i++) {
+		cin>>a;
+		if (a == "report") {
+			ans += to_string(money) + "\n";
+		} else if (100<=(b)<=100000){
+			cin>>b;
+			money += b;
+		}
 	}
 	cout<<ans;
 }
